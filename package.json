@@ -62,7 +62,7 @@
     "typescript": "6.0.3",
     "vitest": "5.1.1"
   },
-  "packageManager": "pnpm@12.25.0",
+  "packageManager": "pnpm@12.25.1",
   "devEngines": {
     "runtime": {
       "name": "node",
