@@ -14,7 +14,7 @@ const project = new Project({
     keywords: ['lockfile', 'monorepo', 'path', 'root', 'workspace'],
     license: 'MIT',
     licensed: true,
-    minNodeVersion: '24.22.1',
+    minNodeVersion: '26.15.0',
     repository: 'git+https://github.com/langri-sha/monorepo-resolve.git',
     type: 'module',
 
@@ -23,7 +23,7 @@ const project = new Project({
       '@langri-sha/projen-project@*',
       '@langri-sha/tsconfig@3.0.0',
       '@langri-sha/vitest@0.2.3',
-      '@types/node@24.19.5',
+      '@types/node@26.6.12',
     ],
   },
   beachball: {
